@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Redazione Automatica: articoli e social in automatico</title>
-<meta name="description" content="Redazione automatica per sito e social: scrive ogni giorno, tu approvi con un tocco e pubblica ovunque. Per aziende, artigiani e professionisti.">
+<meta name="description" content="Il tuo sito e una redazione automatica che scrive ogni giorno: tu approvi con un tocco e pubblichiamo su sito, social e LinkedIn. Per aziende di ogni settore.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -80,6 +80,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 a.cat{text-decoration:none;color:inherit;display:block}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.contact form{max-width:none}.cbox{background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:30px;display:grid;gap:18px}.cbox h3,.contact form h3{font-size:22px}@media(max-width:860px){.contact{grid-template-columns:1fr}}
+.steps.four{grid-template-columns:repeat(4,1fr)}
+.svc{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.svc .card{padding:22px 18px}.svc h3{font-size:19px}.svc .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cy)}
+.svc .card.hi{border-color:rgba(200,255,46,.6)}.svc .card.hi .k{color:var(--lime)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vs ul{list-style:none;margin-top:10px}.vs li{padding:9px 0 9px 20px;border-bottom:1px solid var(--line);position:relative}.vs li:last-child{border-bottom:0}
+.vs li:before{content:"";position:absolute;left:0;top:17px;width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.vs .off li{color:var(--mut)}.vs .off li:before{background:#3a4552}.vs .on{border-color:rgba(200,255,46,.55)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plans .card{display:flex;flex-direction:column}.plans h3{font-size:21px}
+.plans ul{list-style:none;margin:12px 0 16px;flex:1}.plans li{font-size:14.5px;padding:7px 0 7px 18px;border-bottom:1px solid var(--line);position:relative;color:var(--ink)}
+.plans li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.plans .best{border-color:var(--lime);background:linear-gradient(180deg,#151d12,#0b0f15)}
+.plans .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.plans .bdg{display:inline-block;background:var(--lime);color:#06080a;font-family:Archivo;font-weight:900;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-left:6px}
+.plans .su{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cy)}
+@media(max-width:980px){.svc,.plans,.steps.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.svc,.plans,.steps.four,.vs{grid-template-columns:1fr}}
 </style>
 <link rel="canonical" href="https://redazioneautomatica.vercel.app/">
 <meta name="robots" content="index, follow, max-snippet:-1">
@@ -87,10 +105,10 @@ a.cat{text-decoration:none;color:inherit;display:block}
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Redazione Automatica">
 <meta property="og:title" content="Redazione Automatica: articoli e social in automatico">
-<meta property="og:description" content="Redazione automatica per sito e social: scrive ogni giorno, tu approvi con un tocco e pubblica ovunque. Per aziende, artigiani e professionisti.">
+<meta property="og:description" content="Il tuo sito e una redazione automatica che scrive ogni giorno: tu approvi con un tocco e pubblichiamo su sito, social e LinkedIn. Per aziende di ogni settore.">
 <meta property="og:url" content="https://redazioneautomatica.vercel.app/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Redazione Automatica", "url": "https://redazioneautomatica.vercel.app/", "sameAs": ["https://www.instagram.com/redazioneautomatica/"]}, {"@context": "https://schema.org", "@type": "Service", "name": "Redazione Automatica", "serviceType": "Gestione automatica di articoli e contenuti social con approvazione umana", "provider": {"@type": "Organization", "name": "Redazione Automatica", "url": "https://redazioneautomatica.vercel.app/"}, "areaServed": {"@type": "Country", "name": "Italia"}, "description": "Redazione automatica per sito e social: scrive ogni giorno, tu approvi con un tocco e pubblica ovunque. Per aziende, artigiani e professionisti.", "url": "https://redazioneautomatica.vercel.app/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cos'è una redazione automatica?", "acceptedAnswer": {"@type": "Answer", "text": "È un servizio che scrive ogni giorno gli articoli per il tuo sito e i post per i tuoi social. Tu li approvi con un tocco e vengono pubblicati in automatico, senza che tu debba scrivere nulla."}}, {"@type": "Question", "name": "Chi deve approvare i contenuti prima della pubblicazione?", "acceptedAnswer": {"@type": "Answer", "text": "Li approvi tu. Niente va online senza la tua approvazione: l'automazione lavora, la decisione resta sempre tua."}}, {"@type": "Question", "name": "Su quali piattaforme vengono pubblicati i contenuti?", "acceptedAnswer": {"@type": "Answer", "text": "Sul tuo sito e sui tuoi social, con un unico flusso: approvi una volta e il contenuto arriva ovunque."}}, {"@type": "Question", "name": "Per chi è pensata la redazione automatica?", "acceptedAnswer": {"@type": "Answer", "text": "Per piccole e medie aziende, imprese, imprenditori, artigiani, professionisti, attività di commercio e alimentare, cura della persona, casa e costruzioni, agenzie, turismo e ospitalità, associazioni ed enti."}}, {"@type": "Question", "name": "Quanto tempo richiede ogni giorno?", "acceptedAnswer": {"@type": "Answer", "text": "Pochi secondi: ricevi il contenuto sul telefono, lo leggi e lo approvi con un tocco."}}, {"@type": "Question", "name": "Serve avere già un sito web?", "acceptedAnswer": {"@type": "Answer", "text": "Il servizio nasce per far lavorare insieme sito e social. Contattaci e ti diciamo come partire nel tuo caso."}}, {"@type": "Question", "name": "Quanto costa e come si inizia?", "acceptedAnswer": {"@type": "Answer", "text": "Il costo dipende dalle esigenze della tua attività. Scrivici su Instagram all'account @redazioneautomatica e ti rispondiamo con tutti i dettagli."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Redazione Automatica", "url": "https://redazioneautomatica.vercel.app/", "sameAs": ["https://www.instagram.com/redazioneautomatica/"]}, {"@context": "https://schema.org", "@type": "Service", "name": "Redazione Automatica", "serviceType": "Gestione automatica di articoli e contenuti social con approvazione umana", "provider": {"@type": "Organization", "name": "Redazione Automatica", "url": "https://redazioneautomatica.vercel.app/"}, "areaServed": {"@type": "Country", "name": "Italia"}, "description": "Il tuo sito e una redazione automatica che scrive ogni giorno: tu approvi con un tocco e pubblichiamo su sito, social e LinkedIn. Per aziende di ogni settore.", "url": "https://redazioneautomatica.vercel.app/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cos'è una redazione automatica?", "acceptedAnswer": {"@type": "Answer", "text": "È un servizio che scrive ogni giorno gli articoli per il tuo sito e i post per i tuoi social. Tu li approvi con un tocco e vengono pubblicati in automatico, senza che tu debba scrivere nulla."}}, {"@type": "Question", "name": "Chi deve approvare i contenuti prima della pubblicazione?", "acceptedAnswer": {"@type": "Answer", "text": "Li approvi tu. Niente va online senza la tua approvazione: l'automazione lavora, la decisione resta sempre tua."}}, {"@type": "Question", "name": "Su quali piattaforme vengono pubblicati i contenuti?", "acceptedAnswer": {"@type": "Answer", "text": "Sul tuo sito, sui tuoi social e, se vuoi, sulla pagina aziendale LinkedIn e su landing page dedicate alla raccolta di contatti, con un unico flusso: approvi una volta e il contenuto arriva ovunque."}}, {"@type": "Question", "name": "Per chi è pensata la redazione automatica?", "acceptedAnswer": {"@type": "Answer", "text": "Per piccole e medie aziende, imprese, imprenditori, artigiani, professionisti, attività di commercio e alimentare, cura della persona, casa e costruzioni, agenzie, turismo e ospitalità, associazioni ed enti."}}, {"@type": "Question", "name": "Quanto tempo richiede ogni giorno?", "acceptedAnswer": {"@type": "Answer", "text": "Pochi secondi: ricevi il contenuto sul telefono, lo leggi e lo approvi con un tocco."}}, {"@type": "Question", "name": "Serve avere già un sito web?", "acceptedAnswer": {"@type": "Answer", "text": "Il servizio nasce per far lavorare insieme sito e social. Contattaci e ti diciamo come partire nel tuo caso."}}, {"@type": "Question", "name": "Quanto costa e come si inizia?", "acceptedAnswer": {"@type": "Answer", "text": "Il costo dipende dalle esigenze della tua attività. Scrivici su Instagram all'account @redazioneautomatica e ti rispondiamo con tutti i dettagli."}}]}]</script>
 </head>
 <body>
 <canvas id="fx"></canvas>
@@ -104,9 +122,9 @@ a.cat{text-decoration:none;color:inherit;display:block}
 
   <header class="hero">
     <div>
-      <span class="tag">Sito + social, tutto insieme</span>
+      <span class="tag">Sito, redazione e social, tutto insieme</span>
       <h1>Una redazione che lavora <em>per te</em>. Ogni giorno.</h1>
-      <p class="sub">Scrive gli articoli, tu approvi con un tocco, e tutto viene pubblicato sul tuo sito e sui tuoi social. Automazione totale, controllo umano.</p>
+      <p class="sub">Realizziamo il tuo sito e lo affianchiamo a una redazione automatica che scrive ogni giorno. Tu approvi con un tocco e tutto viene pubblicato su sito, social e LinkedIn. Automazione totale, controllo umano.</p>
       <div class="cta-row">
         <a class="btn" href="#contatti">Contattaci</a>
         <a class="btn ghost" href="#come-funziona">Come funziona</a>
@@ -116,7 +134,7 @@ a.cat{text-decoration:none;color:inherit;display:block}
       <div class="scr">
         <small>Bozza di oggi</small>
         <div class="art"><b>Titolo scritto dalla redazione</b><span>Contenuti pronti, nel tono della tua attività.</span></div>
-        <div class="chips"><span>Sito</span><span>Instagram</span><span>TikTok</span><span>Facebook</span></div>
+        <div class="chips"><span>Sito</span><span>Instagram</span><span>TikTok</span><span>LinkedIn</span></div>
         <div class="ok">Approva e pubblica</div>
         <small style="text-align:center">Controllo umano: l'ultima parola è tua</small>
       </div>
@@ -124,14 +142,41 @@ a.cat{text-decoration:none;color:inherit;display:block}
   </header>
 </div>
 
+<section id="il-punto">
+  <div class="wrap">
+    <h2 class="reveal">Chi pubblica di più viene trovato di più.</h2>
+    <p class="lead reveal">Google, e sempre più spesso ChatGPT e Gemini, mostrano prima chi pubblica con regolarità contenuti utili. Ogni articolo è una porta in più da cui un cliente può entrare.</p>
+    <div class="vs">
+      <div class="card reveal off"><h3>Il sito che non pubblica</h3><ul><li>Poche pagine, sempre le stesse da anni</li><li>Lo trova solo chi conosce già il tuo nome</li><li>Nelle ricerche compaiono gli altri</li></ul></div>
+      <div class="card reveal on"><h3>Il concorrente che pubblica</h3><ul><li>Nuovi contenuti ogni settimana</li><li>Pagine che rispondono alle domande dei clienti</li><li>Lo trova anche chi non lo conosce</li></ul></div>
+    </div>
+    <p class="note reveal">Non vendiamo contenuti: ti aiutiamo a farti trovare dai clienti.</p>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <h2 class="reveal">Tutta la tua presenza online. Una sola redazione.</h2>
+    <p class="lead reveal">Scegli i canali che ti servono, al resto pensiamo noi.</p>
+    <div class="svc">
+      <div class="card reveal"><span class="k">Sito</span><h3>Realizzazione del sito</h3><p>Progettato sul piano editoriale, pronto per crescere con i contenuti.</p></div>
+      <div class="card reveal hi"><span class="k">Il cuore del servizio</span><h3>Redazione automatica</h3><p>Articoli e news ogni giorno, scritti per Google e per i motori AI.</p></div>
+      <div class="card reveal"><span class="k">Social</span><h3>Post e caroselli</h3><p>Instagram, Facebook e TikTok sempre attivi, in linea con il sito.</p></div>
+      <div class="card reveal"><span class="k">LinkedIn</span><h3>Pagina aziendale</h3><p>Curata e aggiornata per buyer, partner e candidati.</p></div>
+      <div class="card reveal"><span class="k">Contatti</span><h3>Landing page</h3><p>Pagine dedicate con un modulo per raccogliere richieste.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="come-funziona">
   <div class="wrap">
-    <h2 class="reveal">Tre passaggi. Zero fatica.</h2>
-    <p class="lead reveal">Un'unica app per gestire il tuo sito e le tue pagine social, senza dover scrivere, impaginare e pubblicare ogni volta.</p>
-    <div class="steps">
-      <div class="card reveal"><div class="num">1</div><h3>Scrive</h3><p>Ogni giorno la redazione prepara un certo numero di contenuti sul tuo settore, pronti da leggere, condividere e ricondividere.</p></div>
-      <div class="card reveal"><div class="num">2</div><h3>Approvi</h3><p>Lo controlli dal telefono e lo approvi con un tocco. Nulla esce senza il tuo via libera.</p></div>
-      <div class="card reveal"><div class="num">3</div><h3>Pubblica</h3><p>I contenuti vanno online sul sito e sui social (Instagram, TikTok e non solo) insieme, ogni giorno, anche mentre dormi.</p></div>
+    <h2 class="reveal">Un percorso guidato.</h2>
+    <p class="lead reveal">Dal piano editoriale alla redazione al lavoro, ti accompagniamo in ogni fase.</p>
+    <div class="steps four">
+      <div class="card reveal"><div class="num">1</div><h3>Piano editoriale</h3><p>Temi, tono di voce e obiettivi, partendo dal tuo settore e dai tuoi clienti.</p></div>
+      <div class="card reveal"><div class="num">2</div><h3>Sviluppo del sito</h3><p>Costruito sul piano editoriale, pensato fin dall'inizio per farsi trovare.</p></div>
+      <div class="card reveal"><div class="num">3</div><h3>Sito online</h3><p>Si attivano la redazione automatica e gli altri canali che hai scelto.</p></div>
+      <div class="card reveal"><div class="num">4</div><h3>Redazione al lavoro</h3><p>Ogni giorno nuovi contenuti: li leggi, li approvi con un tocco e vengono pubblicati.</p></div>
     </div>
   </div>
 </section>
@@ -165,8 +210,21 @@ a.cat{text-decoration:none;color:inherit;display:block}
     <div class="why">
       <div class="card reveal"><h3>Costanza</h3><p>Contenuti ogni giorno, senza buchi e senza dover ricordarsi di pubblicare, pronti da condividere e ricondividere.</p></div>
       <div class="card reveal"><h3>Controllo umano</h3><p>Niente va online senza la tua approvazione. L'automazione lavora, la decisione resta tua.</p></div>
-      <div class="card reveal"><h3>Sito e social insieme</h3><p>Un solo flusso per tutto: pubblichi una volta e il contenuto arriva ovunque.</p></div>
-      <div class="card reveal"><h3>Tutto da telefono</h3><p>Una sola app: leggi, approvi e hai finito in pochi secondi.</p></div>
+      <div class="card reveal"><h3>Qualità editoriale</h3><p>Non sembra scritto da un'intelligenza artificiale: testi che si leggono come quelli di una redazione giornalistica, nel tono del tuo settore.</p></div>
+      <div class="card reveal"><h3>Tutti i canali insieme</h3><p>Sito, social, LinkedIn e landing page in un solo flusso, approvato da te in pochi secondi dal telefono.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="soluzioni">
+  <div class="wrap">
+    <h2 class="reveal">Scegli la soluzione giusta per te.</h2>
+    <p class="lead reveal">Ogni soluzione è su misura: canali e frequenza delle pubblicazioni si definiscono insieme.</p>
+    <div class="plans">
+      <div class="card reveal"><span class="lbl">Soluzione 1</span><h3>Sito</h3><ul><li>Piano editoriale</li><li>Progettazione e sviluppo del sito</li><li>Struttura pensata per Google</li></ul><span class="su">Su misura</span></div>
+      <div class="card reveal best"><span class="lbl">Soluzione 2<span class="bdg">Consigliata</span></span><h3>Sito + Redazione automatica</h3><ul><li>Tutto quello della soluzione 1</li><li>Articoli e news ogni giorno</li><li>Approvazione con un tocco</li><li>Visibilità su Google e motori AI</li></ul><span class="su">Su misura</span></div>
+      <div class="card reveal"><span class="lbl">Soluzione 3</span><h3>Sito + Redazione + Social</h3><ul><li>Tutto quello della soluzione 2</li><li>Post e caroselli per i social</li><li>Un unico tono su tutti i canali</li></ul><span class="su">Su misura</span></div>
+      <div class="card reveal"><span class="lbl">Soluzione 4<span class="bdg" style="background:var(--cy)">Completa</span></span><h3>Presenza 360</h3><ul><li>Tutto quello della soluzione 3</li><li>Pagina aziendale LinkedIn</li><li>Landing page per i contatti</li></ul><span class="su">Su misura</span></div>
     </div>
   </div>
 </section>
@@ -174,9 +232,9 @@ a.cat{text-decoration:none;color:inherit;display:block}
 <section id="chi-siamo">
   <div class="wrap">
     <h2 class="reveal">Chi c'è dietro</h2>
-    <p class="lead reveal">Redazione Automatica è un progetto di Chilly Studios. La tecnologia scrive e prepara, le persone controllano.</p>
+    <p class="lead reveal">Redazione Automatica nasce dalla collaborazione tra la direzione editoriale del giornalista Luca Virno e il team tecnico di Chilly Studios, che sviluppa i siti e le automazioni. La tecnologia scrive e prepara, le persone controllano.</p>
     <div class="why">
-      <div class="card reveal"><h3>Ogni contenuto passa da una persona</h3><p>Prima di andare online, ogni articolo e ogni post viene riletto. Tu hai sempre l'ultima parola e puoi modificare o scartare ciò che non ti convince.</p></div>
+      <div class="card reveal"><h3>Ogni contenuto passa da una persona</h3><p>Prima di andare online, ogni articolo e ogni post arriva a te per l'approvazione. Hai sempre l'ultima parola e puoi modificare o scartare ciò che non ti convince.</p></div>
       <div class="card reveal"><h3>Nessun impegno nascosto</h3><p>Ti spieghiamo come funziona, cosa è incluso e quanto costa prima di cominciare. Scrivici e ricevi una risposta chiara.</p></div>
     </div>
     <p class="note reveal">Vuoi vedere come lavoriamo? Sul profilo <a href="https://www.instagram.com/redazioneautomatica/">@redazioneautomatica</a> pubblichiamo ogni giorno i nostri contenuti.</p>
@@ -187,14 +245,14 @@ a.cat{text-decoration:none;color:inherit;display:block}
   <div class="wrap">
     <h2 class="reveal">Domande frequenti</h2>
     <p class="lead reveal">Le risposte alle domande che ci fanno più spesso.</p>
-    <div class="why"><div class="card reveal"><h3 style="font-size:20px">Cos'è una redazione automatica?</h3><p>È un servizio che scrive ogni giorno gli articoli per il tuo sito e i post per i tuoi social. Tu li approvi con un tocco e vengono pubblicati in automatico, senza che tu debba scrivere nulla.</p></div><div class="card reveal"><h3 style="font-size:20px">Chi deve approvare i contenuti prima della pubblicazione?</h3><p>Li approvi tu. Niente va online senza la tua approvazione: l'automazione lavora, la decisione resta sempre tua.</p></div><div class="card reveal"><h3 style="font-size:20px">Su quali piattaforme vengono pubblicati i contenuti?</h3><p>Sul tuo sito e sui tuoi social, con un unico flusso: approvi una volta e il contenuto arriva ovunque.</p></div><div class="card reveal"><h3 style="font-size:20px">Per chi è pensata la redazione automatica?</h3><p>Per piccole e medie aziende, imprese, imprenditori, artigiani, professionisti, attività di commercio e alimentare, cura della persona, casa e costruzioni, agenzie, turismo e ospitalità, associazioni ed enti.</p></div><div class="card reveal"><h3 style="font-size:20px">Quanto tempo richiede ogni giorno?</h3><p>Pochi secondi: ricevi il contenuto sul telefono, lo leggi e lo approvi con un tocco.</p></div><div class="card reveal"><h3 style="font-size:20px">Serve avere già un sito web?</h3><p>Il servizio nasce per far lavorare insieme sito e social. Contattaci e ti diciamo come partire nel tuo caso.</p></div><div class="card reveal"><h3 style="font-size:20px">Quanto costa e come si inizia?</h3><p>Il costo dipende dalle esigenze della tua attività. Scrivici su Instagram all'account @redazioneautomatica e ti rispondiamo con tutti i dettagli.</p></div></div>
+    <div class="why"><div class="card reveal"><h3 style="font-size:20px">Cos'è una redazione automatica?</h3><p>È un servizio che scrive ogni giorno gli articoli per il tuo sito e i post per i tuoi social. Tu li approvi con un tocco e vengono pubblicati in automatico, senza che tu debba scrivere nulla.</p></div><div class="card reveal"><h3 style="font-size:20px">Chi deve approvare i contenuti prima della pubblicazione?</h3><p>Li approvi tu. Niente va online senza la tua approvazione: l'automazione lavora, la decisione resta sempre tua.</p></div><div class="card reveal"><h3 style="font-size:20px">Su quali piattaforme vengono pubblicati i contenuti?</h3><p>Sul tuo sito, sui tuoi social e, se vuoi, sulla pagina aziendale LinkedIn e su landing page dedicate alla raccolta di contatti, con un unico flusso: approvi una volta e il contenuto arriva ovunque.</p></div><div class="card reveal"><h3 style="font-size:20px">Per chi è pensata la redazione automatica?</h3><p>Per piccole e medie aziende, imprese, imprenditori, artigiani, professionisti, attività di commercio e alimentare, cura della persona, casa e costruzioni, agenzie, turismo e ospitalità, associazioni ed enti.</p></div><div class="card reveal"><h3 style="font-size:20px">Quanto tempo richiede ogni giorno?</h3><p>Pochi secondi: ricevi il contenuto sul telefono, lo leggi e lo approvi con un tocco.</p></div><div class="card reveal"><h3 style="font-size:20px">Serve avere già un sito web?</h3><p>Il servizio nasce per far lavorare insieme sito e social. Contattaci e ti diciamo come partire nel tuo caso.</p></div><div class="card reveal"><h3 style="font-size:20px">Quanto costa e come si inizia?</h3><p>Il costo dipende dalle esigenze della tua attività. Scrivici su Instagram all'account @redazioneautomatica e ti rispondiamo con tutti i dettagli.</p></div></div>
   </div>
 </section>
 
 <section id="contatti">
   <div class="wrap">
     <h2 class="reveal">Vuoi saperne di più?</h2>
-    <p class="lead reveal">Scegli la strada che preferisci: scrivici su Instagram oppure lasciaci i tuoi dati e ti richiamiamo noi.</p>
+    <p class="lead reveal">Lavoriamo con pochi clienti alla volta, per seguire ogni progetto con cura. Scrivici su Instagram oppure lasciaci i tuoi dati e ti richiamiamo noi.</p>
     <div class="contact">
       <div class="reveal cbox">
         <h3>Scrivici su Instagram</h3>
