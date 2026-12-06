@@ -31,7 +31,7 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://redazioneautomatica.vercel.app/sitemap.xml
+Sitemap: https://www.redazioneautomatica.it/sitemap.xml
 User-agent: *
 Allow: /
 User-agent: *
@@ -67,4 +67,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://redazioneautomatica.vercel.app/sitemap.xml
+Sitemap: https://www.redazioneautomatica.it/sitemap.xml
