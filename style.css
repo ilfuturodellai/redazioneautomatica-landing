@@ -71,3 +71,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 a.cat{text-decoration:none;color:inherit;display:block}
 .sub{max-width:620px}
+
+/* articoli */
+.post{max-width:760px}
+.post h2{font-size:clamp(24px,3.4vw,32px);margin:34px 0 10px}
+.post p,.post li{font-size:18px;line-height:1.65}
+.post .lead{max-width:none;margin-bottom:10px}
+.post ul,.post ol{padding-left:22px;margin:12px 0}
+.post li{margin:8px 0}
+.post a{text-decoration:underline}
