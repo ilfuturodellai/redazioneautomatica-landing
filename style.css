@@ -80,3 +80,7 @@ a.cat{text-decoration:none;color:inherit;display:block}
 .post ul,.post ol{padding-left:22px;margin:12px 0}
 .post li{margin:8px 0}
 .post a{text-decoration:underline}
+
+/* nav: pulsante Articoli */
+.navr{display:flex;align-items:center;gap:10px}
+.btn.xs{padding:6px 11px;font-size:10px;letter-spacing:.04em}

@@ -28,6 +28,8 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
 .btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 40px -8px rgba(200,255,46,.6)}
 .btn.sm{padding:10px 18px;font-size:13px}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.navr{display:flex;align-items:center;gap:10px}
+.btn.xs{padding:6px 11px;font-size:10px;letter-spacing:.04em}
 .hero{padding:70px 0 90px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cy);border:1px solid rgba(46,230,255,.35);padding:6px 12px;border-radius:999px;margin-bottom:22px}
 h1{font-size:clamp(40px,7vw,78px)}
@@ -117,7 +119,7 @@ a.cat{text-decoration:none;color:inherit;display:block}
 <div class="wrap">
   <nav>
     <div class="logo"><i></i>Redazione Automatica</div>
-    <a class="btn sm" href="#contatti">Contattaci</a>
+    <div class="navr"><a class="btn xs ghost" href="/articoli">Articoli</a><a class="btn sm" href="#contatti">Contattaci</a></div>
   </nav>
 
   <header class="hero">
