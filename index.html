@@ -255,11 +255,15 @@ a.cat{text-decoration:none;color:inherit;display:block}
 <section id="contatti">
   <div class="wrap">
     <h2 class="reveal">Vuoi saperne di più?</h2>
-    <p class="lead reveal">Lavoriamo con pochi clienti alla volta, per seguire ogni progetto con cura. Scrivici su Instagram oppure lasciaci i tuoi dati e ti richiamiamo noi.</p>
+    <p class="lead reveal">Lavoriamo con pochi clienti alla volta, per seguire ogni progetto con cura. Scrivici una email o su Instagram, oppure lasciaci i tuoi dati e ti richiamiamo noi.</p>
     <div class="contact">
       <div class="reveal cbox">
-        <h3>Scrivici su Instagram</h3>
-        <p>Il modo più veloce: un messaggio e ti rispondiamo, raccontandoti come funziona.</p>
+        <h3>Scrivici una email</h3>
+        <p>Raccontaci la tua attività: ti rispondiamo e ti spieghiamo come funziona.</p>
+        <div><a class="btn" href="mailto:info.redazioneautomatica@gmail.com">Invia una email</a></div>
+        <p class="fine" style="margin-bottom:26px"><a href="mailto:info.redazioneautomatica@gmail.com">info.redazioneautomatica@gmail.com</a></p>
+        <h3>Oppure scrivici su Instagram</h3>
+        <p>Un messaggio diretto e ti rispondiamo, raccontandoti come funziona.</p>
         <div><a class="btn" href="https://ig.me/m/redazioneautomatica">Scrivici su Instagram</a></div>
         <p class="fine">Profilo: <a href="https://www.instagram.com/redazioneautomatica/">@redazioneautomatica</a></p>
       </div>
@@ -278,7 +282,7 @@ a.cat{text-decoration:none;color:inherit;display:block}
         <label style="display:flex;gap:10px;align-items:flex-start;font-size:12.5px"><input type="checkbox" name="consenso" required style="width:auto;margin-top:3px"><span>Acconsento al trattamento dei miei dati personali al solo scopo di essere ricontattato in merito al servizio.</span></label>
         <button class="btn" type="submit">Richiedi di essere richiamato</button>
         <div class="ok-msg" id="cok">Grazie, abbiamo ricevuto la tua richiesta. Ti richiamiamo presto.</div>
-        <div class="ok-msg" id="cerr" style="border-color:#ff6b6b;color:#ff9b9b;background:rgba(255,107,107,.08)">Invio non riuscito. Riprova tra poco oppure scrivici su Instagram.</div>
+        <div class="ok-msg" id="cerr" style="border-color:#ff6b6b;color:#ff9b9b;background:rgba(255,107,107,.08)">Invio non riuscito. Riprova tra poco oppure scrivici a info.redazioneautomatica@gmail.com.</div>
       </form>
     </div>
   </div>
@@ -287,7 +291,7 @@ a.cat{text-decoration:none;color:inherit;display:block}
 <footer>
   <div class="wrap">
     <div>Redazione Automatica &middot; <a href="/articoli">Articoli</a></div>
-    <div><a href="https://www.instagram.com/redazioneautomatica/">Instagram @redazioneautomatica</a></div>
+    <div><a href="mailto:info.redazioneautomatica@gmail.com">info.redazioneautomatica@gmail.com</a> &middot; <a href="https://www.instagram.com/redazioneautomatica/">Instagram @redazioneautomatica</a></div>
   </div>
 </footer>
 
@@ -335,7 +339,7 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 if(!f.nome.value.trim()||!f.telefono.value.trim()||!f.attivita.value.trim()||!f.consenso.checked){er.textContent='Compila nome, telefono, attivita e spunta il consenso.';er.style.display='block';return}
 var d={nome:f.nome.value,telefono:f.telefono.value,email:f.email.value,attivita:f.attivita.value,messaggio:f.messaggio.value,_honey:f._honey.value,_subject:'Nuova richiesta da Redazione Automatica',_template:'table',_captcha:'false'};
 var btn=f.querySelector('button');btn.disabled=true;
-fetch('https://script.google.com/macros/s/AKfycbwjAU6pP91yJYeacpq-vkrpbkQImGUGkZkDNisB9dgo0gNRkGXxrrzfhJ07LQK1Eoltig/exec',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){btn.disabled=false;if(j.ok===true){ok.style.display='block';f.reset()}else{er.textContent='Invio non riuscito. Riprova tra poco oppure scrivici su Instagram.';er.style.display='block'}}).catch(function(){btn.disabled=false;er.textContent='Invio non riuscito. Riprova tra poco oppure scrivici su Instagram.';er.style.display='block'});});})();
+fetch('https://script.google.com/macros/s/AKfycbwjAU6pP91yJYeacpq-vkrpbkQImGUGkZkDNisB9dgo0gNRkGXxrrzfhJ07LQK1Eoltig/exec',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){btn.disabled=false;if(j.ok===true){ok.style.display='block';f.reset()}else{er.textContent='Invio non riuscito. Riprova tra poco oppure scrivici a info.redazioneautomatica@gmail.com.';er.style.display='block'}}).catch(function(){btn.disabled=false;er.textContent='Invio non riuscito. Riprova tra poco oppure scrivici a info.redazioneautomatica@gmail.com.';er.style.display='block'});});})();
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
